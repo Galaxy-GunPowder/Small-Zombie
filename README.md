@@ -4,6 +4,8 @@
 [![Status](https://img.shields.io/badge/Status-Release-orange)](#)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey)](#)
 
+> Moved on to [Innocent Fox](https://github.com/Galaxy-GunPowder/innocent-fox): an open-source, fully scriptable, anti-detect, fingerprint perfect Firefox browser.
+
 Lightweight **async Chrome DevTools Protocol (CDP) driver** — launch real Chrome, connect over WebSocket, and automate navigation, DOM queries, network capture, and human-like input without Selenium or Playwright overhead.
 
 ## Why it exists
